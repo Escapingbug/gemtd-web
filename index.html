@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6efe5">
+  <title>零食工坊 · 迷宫塔防</title>
+  <script type="module" crossorigin src="./assets/index-G2hN77BK.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-VwPz9ccU.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span>零食工坊<small>迷宫塔防</small></span>
+      </div>
+      <div class="top-actions">
+        <button class="link-button" id="help-button" type="button"><span class="help-icon" aria-hidden="true">?</span> 玩法</button>
+        <button class="link-button" id="catalog-button" type="button"><span class="catalog-icon" aria-hidden="true">▤</span> 配方图鉴</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="page-head" aria-labelledby="map-name">
+      <div class="map-info">
+        <p class="overline">关卡</p>
+        <h1 id="map-name">夜间烘焙间</h1>
+      </div>
+      <div class="metrics">
+        <div class="metric"><span class="metric-icon wave-icon" aria-hidden="true">≈</span><div><small>波次</small><strong id="metric-wave">1 <span>/ 12</span></strong></div></div>
+        <div class="metric"><span class="metric-icon heart-icon" aria-hidden="true">♥</span><div><small>生命</small><strong id="metric-life">20</strong></div></div>
+        <div class="metric"><span class="metric-icon coin-icon" aria-hidden="true">●</span><div><small>金币</small><strong id="metric-gold">20</strong></div></div>
+      </div>
+    </section>
+
+    <div class="game-layout">
+      <section class="board-card" aria-label="迷宫棋盘">
+        <header class="board-header">
+          <div class="stage-label"><i id="phase-dot"></i><span id="phase-caption">布置阶段</span></div>
+          <button type="button" id="speed" class="speed-button" aria-label="切换游戏速度">1×</button>
+        </header>
+        <div class="viewport">
+          <div id="game-canvas"></div>
+          <div id="fallback-grid" class="fallback-grid" hidden aria-label="迷宫格子"></div>
+          <div class="board-message" id="board-message" aria-live="polite"></div>
+        </div>
+        <footer class="board-footer">
+          <div class="legend"><span><i class="legend-path"></i>地面路线</span><span><i class="legend-point"></i>检查点</span><span><i class="legend-box"></i>堵路箱</span></div>
+          <div class="map-size">15 × 10</div>
+        </footer>
+      </section>
+
+      <aside class="side-stack">
+        <section class="panel wave-panel" aria-labelledby="wave-title">
+          <div class="panel-heading">
+            <div>
+              <p class="overline" id="wave-kicker">本波来客</p>
+              <h2 id="wave-title">第一篮点心</h2>
+            </div>
+            <span class="wave-mark" aria-hidden="true">✦</span>
+          </div>
+          <p id="wave-note" class="muted">普通地面群</p>
+          <p id="wave-next" class="wave-next"></p>
+        </section>
+
+        <section class="panel tray-panel" aria-labelledby="tray-title">
+          <div class="panel-heading tray-heading">
+            <h2 id="tray-title">本轮食材</h2><span id="tray-count" class="count">0 / 5</span>
+          </div>
+          <div class="draft-tray" id="tray" aria-label="本轮候选"></div>
+          <div id="selection"></div>
+        </section>
+      </aside>
+    </div>
+
+    <section class="lower-layout">
+      <div class="panel research-panel">
+        <div class="research-icon" aria-hidden="true">↑</div>
+        <div class="research-info"><h2>进货品质</h2><p id="research-summary" class="muted"></p></div>
+        <button id="research-button" class="secondary-button" type="button"></button>
+      </div>
+      <button id="reset-button" class="link-button reset-button" type="button">重新开局</button>
+    </section>
+  </main>
+
+  <dialog id="overlay" class="overlay">
+    <header class="overlay-header">
+      <h2 id="overlay-title"></h2>
+      <form method="dialog"><button class="close-button" aria-label="关闭">×</button></form>
+    </header>
+    <div id="overlay-body"></div>
+  </dialog>
+
+</body>
+</html>
