@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#f6efe5">
   <link rel="icon" href="./assets/food/cookie.png" type="image/png">
   <title>零食工坊 · 迷宫塔防</title>
-  <script type="module" crossorigin src="./assets/index-to1V4qsd.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DBhVVJKV.css">
+  <script type="module" crossorigin src="./assets/index-vc5Ybp8f.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B3y6Zrcn.css">
 </head>
 <body>
   <header class="topbar">
@@ -57,6 +57,11 @@
           </div>
           <canvas id="fallback-combat" class="fallback-combat" aria-hidden="true" hidden></canvas>
           <div class="board-message" id="board-message" aria-live="polite"></div>
+        </div>
+        <div id="placement-controls" class="placement-controls" hidden>
+          <span id="placement-label" aria-live="polite">先选一个空格</span>
+          <button id="cancel-placement" class="secondary-button" type="button" disabled>取消</button>
+          <button id="confirm-placement" class="primary-button" type="button" disabled>确认建造</button>
         </div>
         <footer class="board-footer">
           <div class="legend"><span><i class="legend-path"></i>地面路线</span><span><i class="legend-repeat"></i>重复经过</span><span><i class="legend-point"></i>检查点</span><span><i class="legend-box"></i>堵路箱</span></div>
