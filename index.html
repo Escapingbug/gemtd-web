@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#f6efe5">
   <title>零食工坊 · 迷宫塔防</title>
-  <script type="module" crossorigin src="./assets/index-2bMdD0yu.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-SBRQpKta.css">
+  <script type="module" crossorigin src="./assets/index-C199MXMo.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D0FlTJpw.css">
 </head>
 <body>
   <header class="topbar">
@@ -36,14 +36,23 @@
     </section>
 
     <div class="game-layout">
-      <section class="board-card" aria-label="迷宫棋盘">
+      <section class="board-card" aria-label="烘焙庭院迷宫">
         <header class="board-header">
           <div class="stage-label"><i id="phase-dot"></i><span id="phase-caption">布置阶段</span></div>
-          <button type="button" id="speed" class="speed-button" aria-label="切换游戏速度">1×</button>
+          <div class="board-tools">
+            <div id="view-tools" class="view-tools" role="group" aria-label="地图视角" hidden>
+              <button type="button" id="zoom-out" aria-label="拉远镜头" title="拉远镜头">−</button>
+              <button type="button" id="view-reset" title="恢复全景">全景</button>
+              <button type="button" id="zoom-in" aria-label="拉近镜头" title="拉近镜头">＋</button>
+            </div>
+            <button type="button" id="speed" class="speed-button" aria-label="切换游戏速度">1×</button>
+          </div>
         </header>
         <div class="viewport">
           <div id="game-canvas"></div>
-          <div id="fallback-grid" class="fallback-grid" hidden aria-label="迷宫格子"></div>
+          <div id="fallback-scroll" class="fallback-scroll" hidden>
+            <div id="fallback-grid" class="fallback-grid" aria-label="迷宫格子"></div>
+          </div>
           <div class="board-message" id="board-message" aria-live="polite"></div>
         </div>
         <footer class="board-footer">
