@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#f6efe5">
   <link rel="icon" href="./assets/food/cookie.png" type="image/png">
   <title>零食工坊 · 迷宫塔防</title>
-  <script type="module" crossorigin src="./assets/index-DYpkrvoA.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BXQXLUOX.css">
+  <script type="module" crossorigin src="./assets/index-BIYz19tY.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-nJqSlL7c.css">
 </head>
 <body>
   <header class="topbar">
@@ -61,6 +61,8 @@
           <div class="board-message" id="board-message" aria-live="polite"></div>
         </div>
         <div id="placement-controls" class="placement-controls" hidden>
+          <div id="steps" aria-label="本轮步骤"></div>
+          <div class="step-copy" aria-live="polite"><h2 id="step-title"></h2><p id="step-hint"></p></div>
           <span id="placement-label" aria-live="polite"></span>
           <button id="plan-keep" class="secondary-button" type="button" hidden>合并与保留</button>
           <button id="cancel-placement" class="secondary-button" type="button" disabled>取消</button>
@@ -80,7 +82,7 @@
         <section class="panel wave-panel" aria-labelledby="wave-title">
           <div class="panel-heading">
             <div>
-              <p class="overline" id="wave-kicker">本波来客</p>
+              <p class="overline" id="wave-kicker">本波敌人</p>
               <h2 id="wave-title">第一篮点心</h2>
             </div>
             <span class="wave-mark" aria-hidden="true">✦</span>
