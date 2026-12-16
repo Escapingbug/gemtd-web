@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#f6efe5">
   <link rel="icon" href="./assets/food/cookie.png" type="image/png">
   <title>零食工坊 · 迷宫塔防</title>
-  <script type="module" crossorigin src="./assets/index-D7-IqyTr.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Cx-EtPdg.css">
+  <script type="module" crossorigin src="./assets/index-BfbQN1B-.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BgN9UQFq.css">
 </head>
 <body>
   <header class="topbar">
@@ -30,8 +30,8 @@
         <h1 id="map-name">烘焙庭院</h1>
       </div>
       <div class="metrics">
-        <div class="metric"><span class="metric-icon wave-icon" aria-hidden="true">≈</span><div><small>波次</small><strong id="metric-wave">1 <span>/ 12</span></strong></div></div>
-        <div class="metric"><span class="metric-icon heart-icon" aria-hidden="true">♥</span><div><small>生命</small><strong id="metric-life">20</strong></div></div>
+        <div class="metric"><span class="metric-icon wave-icon" aria-hidden="true">≈</span><div><small>波次</small><strong id="metric-wave">1 <span>/ 42</span></strong></div></div>
+        <div class="metric"><span class="metric-icon heart-icon" aria-hidden="true">♥</span><div><small>生命</small><strong id="metric-life">15</strong></div></div>
         <div class="metric"><span class="metric-icon coin-icon" aria-hidden="true">●</span><div><small>金币</small><strong id="metric-gold">20</strong></div></div>
       </div>
     </section>
@@ -61,7 +61,7 @@
         </div>
         <div id="placement-controls" class="placement-controls" hidden>
           <span id="placement-label" aria-live="polite"></span>
-          <button id="plan-keep" class="secondary-button" type="button" hidden>预选保留</button>
+          <button id="plan-keep" class="secondary-button" type="button" hidden>合并与保留</button>
           <button id="cancel-placement" class="secondary-button" type="button" disabled>取消</button>
           <button id="confirm-placement" class="primary-button" type="button">抽取五份</button>
         </div>
@@ -100,7 +100,8 @@
         <div class="research-info"><h2>进货品质</h2><p id="research-summary" class="muted"></p></div>
         <button id="research-button" class="secondary-button" type="button"></button>
       </div>
-      <button id="reset-button" class="link-button reset-button" type="button">重新开局</button>
+      <button type="button" class="secondary-button" id="buy-life">买生命</button>
+      <button id="reset-button" class="link-button reset-button" type="button">模式</button>
     </section>
   </main>
 
