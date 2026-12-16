@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#f6efe5">
   <link rel="icon" href="./assets/food/cookie.png" type="image/png">
   <title>零食工坊 · 迷宫塔防</title>
-  <script type="module" crossorigin src="./assets/index-BKbeJQew.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BgN9UQFq.css">
+  <script type="module" crossorigin src="./assets/index-DYpkrvoA.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BXQXLUOX.css">
 </head>
 <body>
   <header class="topbar">
@@ -32,7 +32,7 @@
       <div class="metrics">
         <div class="metric"><span class="metric-icon wave-icon" aria-hidden="true">≈</span><div><small>波次</small><strong id="metric-wave">1 <span>/ 42</span></strong></div></div>
         <div class="metric"><span class="metric-icon heart-icon" aria-hidden="true">♥</span><div><small>生命</small><strong id="metric-life">15</strong></div></div>
-        <div class="metric"><span class="metric-icon coin-icon" aria-hidden="true">●</span><div><small>金币</small><strong id="metric-gold">20</strong></div></div>
+        <div class="metric wallet"><span class="metric-icon coin-icon" aria-hidden="true"></span><div><small>金币</small><strong id="metric-gold">20</strong></div></div>
       </div>
     </section>
 
@@ -40,6 +40,7 @@
       <section class="board-card" aria-label="烘焙庭院迷宫">
         <header class="board-header">
           <div class="stage-label"><i id="phase-dot"></i><span id="phase-caption">布置阶段</span></div>
+          <button type="button" id="replan" class="speed-button" disabled>重新摆放</button>
           <div class="board-tools">
             <button id="track" class="speed-button" type="button" hidden>跟随</button>
             <div id="view-tools" class="view-tools" role="group" aria-label="地图视角" hidden>
@@ -101,7 +102,7 @@
         <button id="research-button" class="secondary-button" type="button"></button>
       </div>
       <button type="button" class="secondary-button" id="buy-life">买生命</button>
-      <button id="reset-button" class="link-button reset-button" type="button">模式</button>
+      <button id="reset-button" class="link-button reset-button" type="button">重新开局</button>
     </section>
   </main>
 
